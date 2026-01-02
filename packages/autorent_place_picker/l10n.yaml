@@ -1,0 +1,6 @@
+arb-dir: lib/l10n
+template-arb-file: picker_en.arb
+output-localization-file: picker_localizations.dart
+output-class: PickerLocalizations
+output-dir: lib/l10n
+synthetic-package: false

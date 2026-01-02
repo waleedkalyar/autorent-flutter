@@ -1,0 +1,23 @@
+name: data
+description: AutoRent Data layer.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  equatable: ^2.0.5
+  http: ^1.1.0
+  http_status: ^3.2.0
+  streaming_shared_preferences: ^2.0.0
+  domain:
+    path: ../domain
+  flutter_injections: ^1.1.2
+
+
+dev_dependencies:
+  json_serializable: ^6.8.0
+  build_runner: ^2.4.9

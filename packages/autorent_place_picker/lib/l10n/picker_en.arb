@@ -1,0 +1,10 @@
+{
+  "selectLocation": "Select Location",
+  "serviceUnavailableInArea": "Service Unavailable in Your Area",
+  "serviceUnavailableMsg": "We're sorry, but our services are currently not available at the location you've selected. Please choose a different location.",
+  "searchLocHere": "Search location here...",
+  "searchingLocation": "Searching location...",
+  "locationSelected": "Location Selected",
+  "confirmLocation": "Confirm Location",
+  "ok": "Ok"
+}

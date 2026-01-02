@@ -1,0 +1,2 @@
+/Users/smc/Documents/AutoRent/android/app/.cxx/RelWithDebInfo/2w5k222f/x86/CMakeFiles/edit_cache.dir
+/Users/smc/Documents/AutoRent/android/app/.cxx/RelWithDebInfo/2w5k222f/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "726428270275",
+    "project_id": "autorent-globl-app",
+    "storage_bucket": "autorent-globl-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726428270275:android:30ccf0957959d54ca1ac76",
+        "android_client_info": {
+          "package_name": "com.autorentcab.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsVOf5pDZGaBKSW_VmRBJyspVJ-np0ewE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726428270275:android:114e6040c6189067a1ac76",
+        "android_client_info": {
+          "package_name": "com.autorentcab.autorent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsVOf5pDZGaBKSW_VmRBJyspVJ-np0ewE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

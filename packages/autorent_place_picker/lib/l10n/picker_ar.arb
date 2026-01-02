@@ -1,0 +1,10 @@
+{
+  "selectLocation": "اختر الموقع",
+  "serviceUnavailableInArea": "الخدمة غير متوفرة في منطقتك",
+  "serviceUnavailableMsg": "نأسف، خدماتنا غير متوفرة حاليًا في الموقع الذي اخترته. يرجى اختيار موقع مختلف.",
+  "searchLocHere": "ابحث عن الموقع هنا...",
+  "searchingLocation": "جارٍ البحث عن الموقع...",
+  "locationSelected": "تم اختيار الموقع",
+  "confirmLocation": "تأكيد الموقع",
+  "ok": "حسنًا"
+}

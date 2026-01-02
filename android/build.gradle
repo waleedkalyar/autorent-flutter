@@ -1,0 +1,45 @@
+
+
+allprojects {
+
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+            url = uri("https://jitpack.io")
+        }
+        maven{
+            url "$rootDir/gateway-repo"
+        }
+
+        maven {
+            Properties properties = new Properties()
+            properties.load(project.rootProject.file('local.properties').newDataInputStream())
+            def gituser = properties.getProperty('gpr.usr')
+            def gitpwd =
+                    properties.getProperty('gpr.key')
+            name = "GitHubPackages"
+            url = uri("https://maven.pkg.github.com/InfibeamAvenues/Dubai")
+            credentials { username = "${gituser}"
+                password = "${gitpwd}"
+            }
+        }
+
+//        flatDir {
+//            dirs("libs")
+//        }
+
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
